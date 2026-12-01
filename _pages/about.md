@@ -4,7 +4,7 @@ title: About
 permalink: /
 lang: en
 lang_ref: about
-subtitle: ECE PhD @ UCLA | Prev @ <a href="https://www.accio.com/work">Alibaba Accio</a> | MS. CS 24' | BS. CS 22'
+subtitle: ECE PhD Candidate @ UCLA | Prev @ <a href="https://www.accio.com/work">Alibaba Accio</a> | MS. CS 24' | BS. CS 22'
 nav_order: 1
 profile:
   align: right
