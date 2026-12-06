@@ -7,6 +7,7 @@ description_zh: 我可以扣篮！
 img: assets/img/dunk.png
 importance: 3
 category: hobby
+img_position: 50% 8%
 ---
 
 

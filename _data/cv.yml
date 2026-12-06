@@ -1,131 +1,107 @@
+# The Resume page. Keep it in step with assets/pdf/Chenda-Duan-CV.pdf (this version follows the PDF of 2026-10-23).
+# Section types: map (name and value pairs), list (plain lines), time_table (entries with a date).
+
 - title: General Information
   type: map
   contents:
     - name: Full Name
       value: Chenda Duan
-    - name : Email
-      value : dcdduan@gmail.com
-    - name : Mobile
-      value : 310-254-5864
     - name: Location
       value: Los Angeles, CA 90025
+    - name: Email
+      value: dcdduan@gmail.com
+    - name: Mobile
+      value: 310-254-5864
+    - name: Links
+      value: >-
+        <a href="https://www.linkedin.com/in/chenda-d">LinkedIn</a>,
+        <a href="https://scholar.google.com/citations?user=DooYOyoAAAAJ">Google Scholar</a>,
+        <a href="https://github.com/Dadaism6">GitHub</a>,
+        <a href="https://chendaduan.com">chendaduan.com</a>
+
+- title: Research Interests
+  type: list
+  contents:
+    - Agentic post-training for LLMs
+    - Structured memory and continual learning for LLMs
+    - AI for neuroscience
+
+- title: Education
+  type: time_table
+  contents:
+    - title: Ph.D. in Electrical and Computer Engineering
+      institution: University of California, Los Angeles (UCLA), Los Angeles, CA
+      year: 09/2024 – Expected 06/2028
+      description:
+        - "<b>Associate Teaching Instructor</b>: Data Mining, Probability and Statistics, Complex Networks"
+    - title: Master of Science in Computer Science
+      institution: University of California, Los Angeles (UCLA), Los Angeles, CA
+      year: 09/2022 – 06/2024
+      description:
+        - "<b>GPA</b>: 3.9/4.0"
+        - "<b>Teaching Assistant</b>: Computer Organization, Computer Graphics"
+    - title: Bachelor of Science in Computer Science
+      institution: University of California, Los Angeles (UCLA), Los Angeles, CA
+      year: 09/2019 – 06/2022
+      description:
+        - "<b>GPA</b>: 4.0/4.0"
+        - Summa Cum Laude
+
 - title: Technical Skills
   type: map
   contents:
     - name: AI & Machine Learning
-      value: Representation learning, Vision-Language Models (VLMs), Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Reinforcement Learning
-    - name : Frameworks & Systems
-      value : PyTorch, TensorFlow, CUDA, Docker, Linux
-    - name : Programming
-      value : Python, C++, R, Java, SQL.
-- title: Education
-  type: time_table
-  contents:
-    - title: Ph.D Student, Electrical and Computer Engineering
-      institution: University of California - Los Angeles, Los Angeles, CA, USA
-      year: 2024.9 - Expected 2028.6
-      description:
-        - "<b><big>Research</big></b>: LLM/VLMs, AI for Science, Data Analysis, and general Machine Learning."
-        - "<b><big>Teaching</big></b>: Associate Teaching Instructor: Data Mining, Probability and Statistics, Complex Networks"
-    - title: Master of Science, Computer Science
-      institution: University of California - Los Angeles, Los Angeles, CA, USA
-      year: 2022.9 - 2024.6
-      description:
-        - "<b><big>GPA</big></b>: 3.9"
-        - "<b><big>Teaching</big></b>: Associate Instructor for CS M152A: Introductory Digital Design Laboratory. Leading the lab, instructing the basic knowledge of verilog and FPGA."
-        - "<b><big>Teaching</big></b>: Teaching Assistant for CS174A: Intro to Computer Graphics. Leading the discussion session with more than 50 students, lecturing advanced graphic knowledge and Javascript."
-        - "<b><big>Teaching</big></b>: Teaching Assistant for CS33: Introduction to Computer Organization. Leading the discussion session with more than 50 students, lecturing basically computer organization and  architecture knowledge."
-        - "<b><big>Core Courses</big></b>:  Cloud Computing, Data Mining, Adversarial Attack and Robustness, Advanced Computer Architecture, Hardware For Machine Learning."
-    - title: Bacholar of Science, Computer Science
-      institution: University of California - Los Angeles, Los Angeles, CA, USA
-      year: 2019.9 - 2022.6
-      description:
-        - "<b><big>GPA</big></b>: 4.0"
-        - "<b><big>Honor</big></b>: Summa Cum Laude, Dean's Honors List"
-        - "<b><big>Teaching</big></b>: Learning Assistant for CS32: Intro to Computer Science, lectured more than 50 students."
-        - "<b><big>Core Courses</big></b>: Algorithms, Computer Organization, Operating Systems, Computer Architecture, Network, Programming Languages, Database, Software Engineering, Computer Vision, NLP, Machine Learning"
+      value: Large Language Models (LLMs), Reinforcement Learning, Representation Learning, Vision-Language Models (VLMs), Retrieval-Augmented Generation (RAG)
+    - name: Frameworks & Systems
+      value: PyTorch, TensorFlow, CUDA, Docker, Linux
+    - name: Programming
+      value: Python, C++, R, Java, SQL
+
 - title: Work / Research Experience
   type: time_table
   contents:
     - title: Research Intern
-      institution: Alibaba, Accio Team
-      year: 2026.3 - Present
+      institution: Alibaba, Accio Team, Sunnyvale, CA
+      year: 03/2026 – 09/2026
       description:
-        - Develop post-training methods for LLMs deployed in Accio Work.
+        - Co-led the post-training for Occamy-1.0, a frontier 35B model specialized for long-horizon agentic tasks, improving its base model by +12.7 points on Claw-Eval and +20.1 points on AutomationBench.
+        - Designed and built scalable agent-training infrastructure, including high-concurrency sandbox orchestration and asynchronous rollout/training; developed a unified co-work task protocol with multi-harness support and automated provisioning of task-specific workspaces.
+        - Designed data-generation pipelines for complex and realistic knowledge-work and office-agent tasks.
+        - Co-led the final post-training, including SFT and SAO RL training. Reproduced and integrated major agent benchmarks into the evaluation stack.
 
     - title: Ph.D. Student, Graduate Researcher
-      institution: UCLA Prof. Vwani Roychowdhury's Group
-      year: 2024.6 - Present
+      institution: UCLA Prof. Roychowdhury's Group, Los Angeles, CA
+      year: 06/2024 – Present
       description:
-        - Developing an agentic video understanding framework for long-context video understanding and open-domain QA tasks.
-        - "Designed a RAG framework for multi-hop QA tasks. Two papers: AAAI 2026 Oral and ICML 2026 under review."
+        - "Designed a RAG framework for multi-hop reasoning and understanding tasks. Two papers: AAAI 2026 Oral, ICML 2026."
         - Developed a diagnosis pipeline that can process and analyze large-scale neuro-medical (iEEG) data. Built a large-scale, comprehensive dataset and benchmarks. ICLR 2026.
-        - Analyzed large-scale brain neuro data and developed models to decode human memories. Paper submitted to Nature and in revision after reviews.
+        - Analyzed large-scale brain neuro data and developed models to decode human memories. Paper submitted to Nature, in revision after reviews.
 
     - title: Research Intern
-      institution: Kuaishou Technology, Kling Team
-      year: 2023.6 - 2023.9
+      institution: Kuaishou Technology, Kling Team, Beijing, China
+      year: 06/2023 – 09/2023
       description:
         - Developed vision-language models for video understanding.
 
     - title: Graduate Researcher
-      institution: UCLA Prof. Bolei Zhou's Group
-      year: 2022.3 - 2024.9
+      institution: UCLA Prof. Bolei Zhou's Group, Los Angeles, CA
+      year: 03/2022 – 09/2024
       description:
         - Proposed a novel method and released a benchmark for embodied scene understanding in VLMs. Provided a large-scale dataset on spatial, temporal, and safety-critical scene understanding. CVPR 2025.
         - Built MetaUrban, a compositional evaluation platform for embodied AI in urban spaces, enabling autonomous driving research at scale. ICLR 2025 Spotlight.
-        - Developed an improved Human-in-the-loop Reinforcement Learning method. The trained agent can master driving tasks in less than 30 minutes. NeurIPS 2023 Spotlight.
+        - Developed an improved human-in-the-loop reinforcement learning method. The trained agent can master driving tasks in less than 30 minutes. NeurIPS 2023 Spotlight.
         - Built and tested a platform for large-scale traffic scenario modeling and simulation for RL, IL, and autonomous driving. NeurIPS 2023.
 
-- title: Projects
-  type: time_table
-  contents:
-    - title: AR Glass Assistants APP (Java, AR)
-      year: 2023.3 - 2023.6
-      description:
-        - Developed an AR Glasses Auxiliary Andriod App using Java, enabling image and sound capture and ensuring a s eamless user experience through efficient compression techniques.
-        - Integrating Google AR core to enable object detection and sound classification.
-        - Implemented a robust queuing system with congestion control to facilitate seamless data transfer between AR glasses and smartphones.
-        - Minimized latency effects through a special design, enhancing the real-time responsiveness of the system.
-        - Tested its resilience and reliability in real-world conditions for AR glasses.
-    - title: Accelaration Library on Apple M Chip and NVIDIA GPU (MetalAPI, CUDA)
-      year: 2023.3 - 2023.6
-      description:
-        - Developed a high-performance GEMM operation program that can achieve 6 TFLOPS performance. Using C++ and Metal API.
-        - Developed an optimized Conv-2d program with CUDA, achieving comparable performance with cuBLAS
-    - title: Gradient-based adversarial attacks against text transformers (Python, NLP)
-      year: 2022.9 - 2022.12
-      description:
-        - Using BARTScore and BLEURT as similarity constraints to perform a gradient-based attack against commonly- used text transformers to explore their potential robustness problems, using Python
-    - title: C++-based Web Server (C++, CI/CD, Rest API)
-      year: 2022.3 - 2022.6
-      description: 
-        - Built a NGINX standard web server with REST API capabilities using C++.
-        - Constructed a CI/CD Pipeline on GCP with Detailed log info, test coverage monitoring using Google Test, and codereview using gerrit. Setup a monitor dashboard to record up-time and request latency.
-        - <a href="https://github.com/Dadaism6/UCLA-CS130-Googolplex">Source Code</a>
-    - title: WebGL-based game (Javascript, WebGL, Computer Graphics)
-      year: 2021.10 - 2021.12
-      description:
-        - Designed and implemented an online basketball-shooting game with advanced graphic features, including shadow, texture, and reflections, using JavaScript and WebGL.
-        - <a href="https://basketball-shooting.herokuapp.com">Demo</a>
-    - title: Egglendar Online Calendar (React, SQL)
-      year: 2020.10 - 2020.12
-      description:
-        - Developed an online student calendar specially for international students, with features of importing and converting calendars, adding school course schedules, and finding classmates.
-        - Using Material-UI for designing and React for the front-end framework, and MySQL as the database.
-
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 2019 - 2022
-      items: 
-        - Dean's Honors List * 9
-        - Summa Cum Laude
-
-- title: Other Interests
+- title: Selected Publications
   type: list
   contents:
-    - <a>Sports:</a> Basketball (I can dunk!), Badminton
-    - <a>Music:</a> Double-keyboard Electone
-    - <a>Gaming:</a> League of Legends, Valorant, BattleField, Overwatch, Terraria, Many more on steam and epic.
+    - One paper submitted to Nature, in revision.
+    - "“Occamy-1.0: Open Pareto-frontier 35B Intelligence for Co-work”. arXiv 2026."
+    - "“Panini: Continual Learning in Token Space via Structured Memory”. ICML 2026."
+    - "“Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research”. ICLR 2026."
+    - "“Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces”. AAAI 2026 (Oral)."
+    - "“Self-Supervised Distillation of Legacy Rule-Based Methods for Enhanced EEG-Based Decision-Making”. MICCAI 2025."
+    - "“Embodied Scene Understanding for Vision Language Models via MetaVQA”. CVPR 2025."
+    - "“MetaUrban: A Simulation Platform for Embodied AI in Urban Spaces”. ICLR 2025 (Spotlight)."
+    - "“Learning from Active Human Involvement through Proxy Value Propagation”. NeurIPS 2023 (Spotlight)."
+    - "“ScenarioNet: Open-Source Platform for Large-Scale Traffic Scenario Simulation and Modeling”. NeurIPS 2023."

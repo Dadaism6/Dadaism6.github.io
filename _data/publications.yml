@@ -1,0 +1,189 @@
+# Publications, newest first. To add one, copy a block and edit it.
+#
+#   topic     agent | memory | neuro | embodied | genomics   (decides colour, filter and home-page column)
+#   selected  true shows the paper on the home page under its direction
+#   venue     short name shown as the badge; note is the award or track (Oral, Spotlight)
+#   authors   one string; put * after a name for equal contribution. "Chenda Duan" is set in bold automatically.
+#   image / video   file in /assets/img/teaser/
+#   links     any of paper, arxiv, code, website, model
+#   label     a short name shown in place of a picture when there is none
+#   points    what I did on the project, one sentence each; shown on the home page under a selected paper
+
+- id: occamy
+  title: "Occamy-1.0: Open Pareto-frontier 35B Intelligence for Co-work"
+  authors: Wenhui Chen, Shiwen Cheng, Hao Dong, Chenda Duan, and 39 others (Accio Team, in alphabetical order)
+  venue: arXiv 2026
+  venue_full: arXiv preprint
+  year: 2026
+  topic: agent
+  selected: true
+  label: Occamy-1.0
+  links:
+    website: https://accio-lab.github.io/occamy/
+    arxiv: https://arxiv.org/abs/2609.11977
+    code: https://github.com/Accio-Lab/Dressage
+    model: https://huggingface.co/Accio-Lab/occamy-1.0
+  points:
+    en:
+      - Co-led the <strong>post-training</strong> of this 35B model for long-horizon agentic tasks, including SFT and SAO reinforcement learning. It gains 12.7 points on Claw-Eval and 20.1 points on AutomationBench over its base model.
+      - Designed and built the <strong>agent-training infrastructure</strong>, with high-concurrency sandbox orchestration and asynchronous rollout and training.
+      - Developed a unified <strong>co-work task protocol</strong> with multi-harness support and automated provisioning of task workspaces.
+      - Designed the <strong>data-generation pipelines</strong> for complex, realistic knowledge-work and office tasks, and brought the major agent benchmarks into the evaluation stack.
+    zh:
+      - 共同主导这个 35B 模型的<strong>后训练</strong>，包括 SFT 和 SAO 强化学习。模型面向长程智能体任务，相比基座模型在 Claw-Eval 上提升 12.7 分，在 AutomationBench 上提升 20.1 分。
+      - 设计并搭建<strong>智能体训练基础设施</strong>，支持高并发的沙盒编排和异步的 rollout 与训练。
+      - 开发统一的 <strong>co-work 任务协议</strong>，支持多种 harness，并能自动配置任务所需的工作区。
+      - 设计<strong>数据生成流程</strong>，覆盖复杂、真实的知识工作和办公类任务，并把主流智能体评测接入评测体系。
+
+- id: panini
+  title: "Panini: Continual Learning in Token Space via Structured Memory"
+  authors: Shreyas Rajesh, Pavan Holur, Mehmet Yigit Turali, Chenda Duan, Vwani Roychowdhury
+  venue: ICML 2026
+  venue_full: International Conference on Machine Learning
+  year: 2026
+  topic: memory
+  selected: true
+  image: panini.png
+  links:
+    paper: https://arxiv.org/pdf/2602.15156
+    code: https://github.com/roychowdhuryresearch/gsw-memory
+
+- id: omni-ieeg
+  title: "Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research"
+  authors: Chenda Duan*, Yipeng Zhang*, Sotaro Kanai, Yuanyi Ding, Atsuro Daida, Pengyue Yu, Tiancheng Zheng, Naoto Kuroda, Shaun A. Hussain, Eishi Asano, Hiroki Nariai, Vwani Roychowdhury
+  venue: ICLR 2026
+  venue_full: International Conference on Learning Representations
+  year: 2026
+  topic: neuro
+  selected: true
+  image: omni-ieeg.png
+  links:
+    paper: https://openreview.net/forum?id=rv9lQpY5cG
+    arxiv: https://arxiv.org/abs/2602.16072
+    code: https://github.com/Omni-iEEG/Omni-iEEG
+    website: https://omni-ieeg.github.io/omni-ieeg/
+
+- id: phase
+  title: "PHASE: A Physiology-Guided Hierarchical Foundation Model for Intracranial EEG"
+  authors: Yipeng Zhang, Chenda Duan, Yuanyi Ding, Tianyi Wang, Atsuro Daida, Masaki Izumi, Yuta Tanoue, Naoto Kuroda, Shaun A. Hussain, Nishant Sinha, Eishi Asano, Hiroki Nariai, Vwani Roychowdhury
+  venue: arXiv 2026
+  venue_full: arXiv preprint
+  year: 2026
+  topic: neuro
+  selected: true
+  image: phase.png
+  links:
+    arxiv: https://arxiv.org/abs/2609.36087
+    website: https://omni-ieeg.github.io/phase/
+
+- id: gsw
+  title: "Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces"
+  authors: Shreyas Rajesh, Pavan Holur, Chenda Duan, David Chong, Vwani Roychowdhury
+  venue: AAAI 2026
+  note: Oral
+  venue_full: AAAI Conference on Artificial Intelligence
+  year: 2026
+  topic: memory
+  selected: true
+  image: gsw.png
+  links:
+    arxiv: https://arxiv.org/abs/2511.07587
+    code: https://github.com/roychowdhuryresearch/gsw-memory
+
+- id: memory-decoding
+  title: "Reading specific memories from human neurons before and after sleep"
+  authors: Yuanyi Ding, Soraya L. S. Dunn, John J. Sakon, Zahra M. Aghajan, Christopher A. Chan, Aditya Datta, Chenda Duan, Yipeng Zhang, Joel I. Berger, Ariane E. Rhone, Kirill V. Nourski, Hiroto Kawasaki, Matthew A. Howard III, Vwani P. Roychowdhury, Itzhak Fried
+  venue: bioRxiv 2025
+  venue_full: bioRxiv preprint
+  year: 2025
+  topic: neuro
+  selected: true
+  image: memory-decoding.png
+  links:
+    paper: https://www.biorxiv.org/content/10.1101/2025.07.01.662486v4.full
+    code: https://github.com/roychowdhuryresearch/human-memory-decoder
+
+- id: ss2ld
+  title: "Self-Supervised Distillation of Legacy Rule-Based Methods for Enhanced EEG-Based Decision-Making"
+  authors: Yipeng Zhang, Yuanyi Ding, Chenda Duan, Atsuro Daida, Hiroki Nariai, Vwani Roychowdhury
+  venue: MICCAI 2025
+  venue_full: International Conference on Medical Image Computing and Computer Assisted Intervention
+  year: 2025
+  topic: neuro
+  image: ss2ld.png
+  links:
+    arxiv: https://arxiv.org/abs/2507.14542
+
+- id: metavqa
+  title: "Embodied Scene Understanding for Vision Language Models via MetaVQA"
+  authors: Weizhen Wang, Chenda Duan, Zhenghao Peng, Yuxin Liu, Bolei Zhou
+  venue: CVPR 2025
+  venue_full: Conference on Computer Vision and Pattern Recognition
+  year: 2025
+  topic: embodied
+  video: cover_metavqa.mp4
+  links:
+    arxiv: https://arxiv.org/abs/2501.09167
+    website: https://metadriverse.github.io/metavqa
+
+- id: metaurban
+  title: "MetaUrban: An Embodied AI Simulation Platform for Urban Micromobility"
+  authors: Wayne Wu, Honglin He, Jack He, Yiran Wang, Chenda Duan, Zhizheng Liu, Quanyi Li, Bolei Zhou
+  venue: ICLR 2025
+  note: Spotlight
+  venue_full: International Conference on Learning Representations
+  year: 2025
+  topic: embodied
+  video: metaurban_short.mp4
+  links:
+    arxiv: https://arxiv.org/abs/2407.08725
+    website: https://metadriverse.github.io/metaurban
+
+- id: pvp
+  title: "Learning from Active Human Involvement through Proxy Value Propagation"
+  authors: Zhenghao Peng, Wenjie Mo, Chenda Duan, Quanyi Li, Bolei Zhou
+  venue: NeurIPS 2023
+  note: Spotlight
+  venue_full: Neural Information Processing Systems
+  year: 2023
+  topic: embodied
+  video: cover_HACO.mp4
+  links:
+    paper: https://openreview.net/pdf?id=q8SukwaEBy
+    code: https://github.com/metadriverse/PVP
+    website: https://metadriverse.github.io/pvp
+
+- id: scenarionet
+  title: "ScenarioNet: Open-Source Platform for Large-Scale Traffic Scenario Simulation and Modeling"
+  authors: Quanyi Li*, Zhenghao Peng*, Lan Feng*, Zhizheng Liu, Chenda Duan, Wenjie Mo, Bolei Zhou
+  venue: NeurIPS 2023
+  venue_full: Neural Information Processing Systems, Datasets and Benchmarks Track
+  year: 2023
+  topic: embodied
+  image: cover_ScenarioNet.gif
+  links:
+    arxiv: https://arxiv.org/abs/2306.12241
+    code: https://github.com/metadriverse/scenarionet
+    website: https://metadriverse.github.io/scenarionet
+
+- id: celltype
+  title: "Cell type deconvolution of bulk blood RNA-Seq to reveal biological insights of neuropsychiatric disorders"
+  authors: Toni Boltz, Tommer Schwarz, Merel Bot, Kangcheng Hou, Christa Caggiano, Sandra Lapinska, Chenda Duan, Marco P. Boks, Rene S. Kahn, Noah Zaitlen, Bogdan Pasaniuc, Roel Ophoff
+  venue: European Neuropsychopharmacology 2022
+  venue_full: European Neuropsychopharmacology
+  year: 2022
+  topic: genomics
+  image: cover_celltype.png
+  links:
+    paper: https://www.biorxiv.org/content/10.1101/2023.05.24.542156v1.abstract
+
+- id: eqtl
+  title: "Powerful eQTL mapping through low-coverage RNA sequencing"
+  authors: Tommer Schwarz, Toni Boltz, Kangcheng Hou, Merel Bot, Chenda Duan, Loes Olde Loohuis, Marco P. Boks, René S. Kahn, Roel A. Ophoff, Bogdan Pasaniuc
+  venue: HGG Advances 2022
+  venue_full: Human Genetics and Genomics Advances
+  year: 2022
+  topic: genomics
+  image: cover_eqtl.jpg
+  links:
+    paper: https://www.sciencedirect.com/science/article/pii/S2666247722000197

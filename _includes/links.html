@@ -1,0 +1,8 @@
+{%- comment -%} The links of one publication. A project site, when there is one, comes first and is drawn
+   as a button so that it stands out from the links to the paper. Usage: {% include links.html pub=pub %} {%- endcomment -%}
+{%- assign l = include.pub.links -%}
+{%- if l.website %}<a class="site-link" href="{{ l.website }}">{% include icon.html name="site" %}{{ t.pubs.website }}</a>{% endif %}
+{%- if l.paper %}<a href="{{ l.paper }}">{{ t.pubs.paper }}</a>{% endif %}
+{%- if l.arxiv %}<a href="{{ l.arxiv }}">{{ t.pubs.arxiv }}</a>{% endif %}
+{%- if l.code %}<a href="{{ l.code }}">{{ t.pubs.code }}</a>{% endif %}
+{%- if l.model %}<a href="{{ l.model }}">{{ t.pubs.model }}</a>{% endif %}

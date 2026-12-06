@@ -1,10 +1,9 @@
 ---
 layout: cv
-permalink: /resume/
 title: Resume
+permalink: /resume/
 lang: en
 lang_ref: cv
-nav: true
-nav_order: 2
+description: Resume of Chenda Duan.
 cv_pdf: Chenda-Duan-CV.pdf
 ---

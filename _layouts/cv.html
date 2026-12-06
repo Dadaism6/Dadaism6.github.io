@@ -1,35 +1,61 @@
 ---
 layout: default
 ---
-<!-- _layouts/cv.html -->
-        <div class="post">
-
-          <header class="post-header">
-            <h1 class="post-title">{{ page.title }} {% if page.cv_pdf %}<a href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}" target="_blank" rel="noopener noreferrer" class="float-right"><i class="fas fa-file-pdf"></i></a>{% endif %}</h1>
-            <p class="post-description">{{ page.description }}</p>
-          </header>
-
-          <article>
-            <div class="cv">
-              {% for entry in site.data.cv %}
-                <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
-                  <div>
-                  {% if entry.type == "list" %}
-                    {% include cv/list.html %}
-                  {% elsif entry.type == "map" %}
-                    {% include cv/map.html %}
-                  {% elsif entry.type == "nested_list" %}
-                    {% include cv/nested_list.html %}
-                  {% elsif entry.type == "time_table" %}
-                   {% include cv/time_table.html %}
-                  {% else %}
-                    {{ entry.contents }}
-                  {% endif %}
-                  </div>
-                </div>
-              {% endfor %}
-              </div>
-          </article>
-
+{%- include setup.html -%}
+<div class="page">
+  <div class="wrap">
+    <header class="page__head">
+      <h1>{{ page.title }}</h1>
+      {%- if page.cv_pdf %}
+      <a class="btn" href="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}">{{ t.cv.download }}</a>
+      {%- endif %}
+    </header>
+    {%- for entry in site.data.cv %}
+    <section class="cv__sec">
+      <h2>{{ entry.title }}</h2>
+      <div>
+        {%- if entry.type == "map" %}
+        <dl class="cv__map">
+          {%- for row in entry.contents %}
+          <dt>{{ row.name }}</dt>
+          <dd>{{ row.value }}</dd>
+          {%- endfor %}
+        </dl>
+        {%- elsif entry.type == "time_table" %}
+        {%- for row in entry.contents %}
+        <div class="cv__entry">
+          {%- if row.title %}
+          <h3>{{ row.title }}</h3>
+          {%- endif %}
+          <p class="cv__meta">{% if row.institution %}<span>{{ row.institution }}</span>{% endif %}<span>{{ row.year }}</span></p>
+          {%- if row.description %}
+          <ul>
+            {%- for line in row.description %}
+            <li>{{ line }}</li>
+            {%- endfor %}
+          </ul>
+          {%- endif %}
+          {%- if row.items %}
+          <ul>
+            {%- for line in row.items %}
+            <li>{{ line }}</li>
+            {%- endfor %}
+          </ul>
+          {%- endif %}
         </div>
+        {%- endfor %}
+        {%- elsif entry.type == "list" %}
+        <ul class="cv__list">
+          {%- for line in entry.contents %}
+          <li>{{ line }}</li>
+          {%- endfor %}
+        </ul>
+        {%- else %}
+        {{ entry.contents }}
+        {%- endif %}
+      </div>
+    </section>
+    {%- endfor %}
+    {{ content }}
+  </div>
+</div>

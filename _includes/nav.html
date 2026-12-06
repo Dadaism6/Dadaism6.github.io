@@ -1,0 +1,17 @@
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="{{ home_url | relative_url }}">{{ t.name }}</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links">{{ t.menu }}</button>
+    <nav class="nav__links" id="nav-links" aria-label="{{ t.menu }}">
+      {%- for item in site.data.nav %}
+      {%- assign item_url = root | append: item.url %}
+      <a href="{{ item_url | relative_url }}"{% if page.lang_ref == item.ref %} aria-current="page"{% endif %}>{{ t.nav[item.ref] }}</a>
+      {%- endfor %}
+      <a class="nav__lang" href="{{ other_url | relative_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}" aria-label="{{ t.lang_switch_label }}">{{ t.lang_switch }}</a>
+      <button class="nav__theme" type="button" data-theme-toggle aria-label="{{ t.theme_toggle }}" title="{{ t.theme_toggle }}">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>

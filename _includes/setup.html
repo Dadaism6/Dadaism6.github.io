@@ -1,0 +1,31 @@
+{%- comment -%}
+  Sets the variables every template needs:
+    lang       "en" or "zh"
+    t          interface text for that language (from _data/i18n.yml)
+    root       "" for English, "/zh" for Chinese
+    home_url   the home page of the current language
+    other_url  the same page in the other language (or that language's home page)
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == "zh" -%}
+  {%- assign root = "/zh" -%}
+  {%- assign other_lang = "en" -%}
+{%- else -%}
+  {%- assign root = "" -%}
+  {%- assign other_lang = "zh" -%}
+{%- endif -%}
+{%- assign home_url = root | append: "/" -%}
+{%- if page.lang_ref -%}
+  {%- if lang == "zh" -%}
+    {%- assign other_url = page.url | remove_first: "/zh" -%}
+  {%- else -%}
+    {%- assign other_url = "/zh" | append: page.url -%}
+  {%- endif -%}
+{%- else -%}
+  {%- if lang == "zh" -%}
+    {%- assign other_url = "/" -%}
+  {%- else -%}
+    {%- assign other_url = "/zh/" -%}
+  {%- endif -%}
+{%- endif -%}

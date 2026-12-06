@@ -1,10 +1,9 @@
 ---
 layout: cv
-permalink: /zh/resume/
 title: 简历
+permalink: /zh/resume/
 lang: zh
 lang_ref: cv
-nav: true
-nav_order: 2
+description: 段辰达的简历。
 cv_pdf: Chenda-Duan-CV.pdf
 ---

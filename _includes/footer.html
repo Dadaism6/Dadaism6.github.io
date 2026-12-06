@@ -1,25 +1,22 @@
-    {% if site.footer_fixed %}
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
-        &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{ site.footer_text }}
-        {%- if site.impressum_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
-        {%- endif -%}
-        {%- if site.last_updated -%}
-        Last updated: {{ "now" | date: '%B %d, %Y' }}.
-        {%- endif %}
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__name">{{ t.name }}</p>
+        <p>{{ site.data.profile.role[lang] }}</p>
+        <p>{{ site.data.profile.location[lang] }} &nbsp; <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
       </div>
-    </footer>
-    {%- else -%}
-    <footer class="sticky-bottom mt-5">
-      <div class="container">
-        &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{ site.footer_text }}
-        {%- if site.impressum_path -%}
-        <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
-        {%- endif -%}
-        {%- if site.last_updated -%}
-        Last updated: {{ "now" | date: '%B %d, %Y' }}.
-        {%- endif %}
-      </div>
-    </footer>
-    {%- endif %}
+      <ul class="foot__links">
+        {%- for link in site.data.profile.links %}
+        {%- unless link.internal %}
+        <li><a href="{{ link.url }}">{% include icon.html name=link.key %}<span>{{ link.label[lang] }}</span></a></li>
+        {%- endunless %}
+        {%- endfor %}
+      </ul>
+    </div>
+    <p class="foot__small">&copy; {{ site.time | date: "%Y" }} {{ site.title }}. {{ t.footer.built }} {{ t.footer.updated }}: {{ site.time | date: "%Y-%m-%d" }}.</p>
+  </div>
+</footer>
+<div aria-hidden="true" class="vh">
+  <script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=nCE9AwDIOaj24LvfzA423kLKRRyG5g0hflb-BYRiz4M&amp;cl=ffffff&amp;w=a"></script>
+</div>

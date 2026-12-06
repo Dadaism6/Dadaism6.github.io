@@ -1,0 +1,193 @@
+---
+layout: default
+---
+{%- include setup.html -%}
+{%- assign p = site.data.profile -%}
+
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="who">
+        <img src="{{ p.photo | prepend: '/assets/img/' | relative_url }}" width="52" height="52" alt="">
+        <span><strong>{{ t.name }}</strong>{{ p.role[lang] }}</span>
+      </p>
+      <h1 class="statement">
+        {%- for line in p.statement %}
+        {%- assign dir = p.directions | where: "topic", line.topic | first %}
+        <button type="button" data-topic="{{ line.topic }}" data-form="{{ line.topic }}" data-title="{{ dir.title[lang] | escape }}" data-caption="{{ line.caption[lang] | escape }}" aria-pressed="false"><i class="dot" aria-hidden="true"></i><span>{{ line[lang] }}</span></button>
+        {%- endfor %}
+      </h1>
+      {%- if p.status %}
+      <div class="status">
+        <div>
+          <p class="status__lead"><i class="status__dot" aria-hidden="true"></i>{{ p.status.lead[lang] }}</p>
+          <p class="status__text">{{ p.status.text[lang] }}</p>
+        </div>
+        <a class="status__cta" href="mailto:{{ site.email }}">{% include icon.html name="email" %}{{ p.status.cta[lang] }}</a>
+      </div>
+      {%- endif %}
+      <ul class="links">
+        {%- for link in p.links %}
+        {%- if link.internal %}
+        {%- assign link_url = root | append: link.url | relative_url %}
+        {%- else %}
+        {%- assign link_url = link.url %}
+        {%- endif %}
+        <li><a href="{{ link_url }}">{% include icon.html name=link.key %}<span>{{ link.label[lang] }}</span></a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="field">
+      <canvas id="field" role="img" aria-label="{{ t.home.field_label }}" data-hub="LLM" data-tools="{{ t.home.field_tools | join: '|' }}"></canvas>
+      <div class="field__tabs" role="group" aria-label="{{ t.home.field_tabs }}">
+        {%- for line in p.statement %}
+        <button class="chip" type="button" data-form="{{ line.topic }}" data-topic="{{ line.topic }}" aria-pressed="false"><i class="dot" aria-hidden="true"></i>{{ line.short[lang] }}</button>
+        {%- endfor %}
+      </div>
+      <p class="field__cap" id="field-cap" aria-hidden="true"><i class="dot"></i><span><strong></strong> <span></span></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="research">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2>{{ t.home.directions }}</h2>
+    </div>
+    <div class="dirs">
+      {%- for dir in p.directions %}
+      {%- assign pubs = site.data.publications | where: "topic", dir.topic | where: "selected", true %}
+      <article class="dir" id="dir-{{ dir.topic }}" data-topic="{{ dir.topic }}">
+        <h3><i class="dot" aria-hidden="true"></i><span>{{ dir.title[lang] }}</span></h3>
+        <p class="dir__blurb">{{ dir.blurb[lang] }}</p>
+        <p class="dir__label">{{ t.home.work_label }}</p>
+        <ul class="works">
+          {%- for item in dir.extra %}
+          <li>
+            <p class="work__title"><a href="{{ item.url }}">{{ item.title }}</a></p>
+            <p class="work__meta">{{ item.venue }}. {{ item.note[lang] }}</p>
+          </li>
+          {%- endfor %}
+          {%- for pub in pubs %}
+          {%- assign href = pub.links.website | default: pub.links.arxiv | default: pub.links.paper %}
+          <li>
+            <p class="work__title"><a href="{{ href }}">{{ pub.title }}</a></p>
+            <p class="work__meta">{{ pub.venue }}{% if pub.note %}<span class="tag">{{ pub.note }}</span>{% endif %}</p>
+            <p class="work__links">{% include links.html pub=pub %}</p>
+            {%- if pub.points %}
+            <ul class="work__points">
+              {%- for point in pub.points[lang] %}
+              <li>{{ point }}</li>
+              {%- endfor %}
+            </ul>
+            {%- endif %}
+          </li>
+          {%- endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- assign pubs_url = root | append: "/publications/" %}
+    <p class="more"><a href="{{ pubs_url | relative_url }}">{{ t.home.all_pubs }}</a></p>
+  </div>
+</section>
+
+<section class="sec" id="news">
+  <div class="wrap split">
+    <div class="sec__head"><h2>{{ t.home.news }}</h2></div>
+    <div>
+      {%- assign news = site.news | reverse %}
+      {%- if lang == "zh" %}{% assign date_format = "%Y 年 %-m 月" %}{% else %}{% assign date_format = "%b %Y" %}{% endif %}
+      <ol class="rows">
+        {%- assign shown = 0 %}
+        {%- for item in news %}
+        {%- unless item.hidden %}
+        {%- assign shown = shown | plus: 1 %}
+        {%- if shown <= 5 %}
+        <li>
+          <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: date_format }}</time>
+          <div class="what">{% if lang == "zh" and item.content_zh %}{{ item.content_zh | markdownify | remove: "<p>" | remove: "</p>" }}{% else %}{{ item.content | markdownify | remove: "<p>" | remove: "</p>" }}{% endif %}</div>
+        </li>
+        {%- endif %}
+        {%- endunless %}
+        {%- endfor %}
+      </ol>
+      {%- if shown > 5 %}
+      <details class="older">
+        <summary>{{ t.home.news_more }}</summary>
+        <ol class="rows">
+          {%- assign shown = 0 %}
+          {%- for item in news %}
+          {%- unless item.hidden %}
+          {%- assign shown = shown | plus: 1 %}
+          {%- if shown > 5 %}
+          <li>
+            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: date_format }}</time>
+            <div class="what">{% if lang == "zh" and item.content_zh %}{{ item.content_zh | markdownify | remove: "<p>" | remove: "</p>" }}{% else %}{{ item.content | markdownify | remove: "<p>" | remove: "</p>" }}{% endif %}</div>
+          </li>
+          {%- endif %}
+          {%- endunless %}
+          {%- endfor %}
+        </ol>
+      </details>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="path">
+  <div class="wrap split">
+    <div class="sec__head"><h2>{{ t.home.path }}</h2></div>
+    <ol class="rows">
+      {%- for step in p.path %}
+      <li>
+        <span class="when">{{ step.years }}</span>
+        <div class="what">
+          <strong>{% if step.url %}<a href="{{ step.url }}">{{ step.title[lang] }}</a>{% else %}{{ step.title[lang] }}{% endif %}</strong>
+          <p>{{ step.note[lang] }}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="earlier">
+  <div class="wrap split">
+    <div class="sec__head"><h2>{{ t.home.earlier }}</h2></div>
+    <div>
+      <p>{{ p.earlier.intro[lang] }}</p>
+      <ul class="earlier">
+        {%- for topic in p.earlier.topics %}
+        {%- assign pubs = site.data.publications | where: "topic", topic %}
+        {%- for pub in pubs %}
+        {%- assign href = pub.links.website | default: pub.links.arxiv | default: pub.links.paper %}
+        <li data-topic="{{ pub.topic }}">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="{{ href }}">{{ pub.title }}</a></p>
+            <p class="work__meta">{{ pub.venue }}{% if pub.note %}<span class="tag">{{ pub.note }}</span>{% endif %}</p>
+            <p class="work__links">{% include links.html pub=pub %}</p>
+          </div>
+        </li>
+        {%- endfor %}
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap split">
+    <div class="sec__head"><h2>{{ t.home.about }}</h2></div>
+    <div class="about">
+      <img src="{{ p.photo | prepend: '/assets/img/' | relative_url }}" width="168" height="168" alt="{{ t.name }}" loading="lazy">
+      <div>
+        {%- for para in p.about[lang] %}
+        <p>{{ para }}</p>
+        {%- endfor %}
+        {{ content }}
+      </div>
+    </div>
+  </div>
+</section>
