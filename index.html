@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chenda Duan</title>
+<meta name="description" content="Chenda Duan is a PhD candidate at UCLA. He trains agentic LLMs, builds brain and memory for them, and studies how the human brain works.">
+<meta name="author" content="Chenda Duan">
+<link rel="canonical" href="https://chendaduan.com/">
+<link rel="alternate" hreflang="en" href="https://chendaduan.com/">
+<link rel="alternate" hreflang="zh" href="https://chendaduan.com/zh/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chenda Duan">
+<meta property="og:title" content="Chenda Duan">
+<meta property="og:description" content="Chenda Duan is a PhD candidate at UCLA. He trains agentic LLMs, builds brain and memory for them, and studies how the human brain works.">
+<meta property="og:url" content="https://chendaduan.com/">
+<meta property="og:image" content="https://chendaduan.com/assets/img/chenda_newpic.png">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/img/littlechicken.jpg">
+<link rel="preload" href="/assets/site/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/site.css?v=20261206">
+<link rel="alternate" type="application/rss+xml" title="Chenda Duan" href="/feed.xml">
+<script>
+  // Pick the theme before the page paints: the visitor's saved choice, else the system setting.
+  (function () {
+    var root = document.documentElement;
+    var theme = null;
+    try { theme = localStorage.getItem("theme"); } catch (e) {}
+    if (theme !== "light" && theme !== "dark") {
+      theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    root.setAttribute("data-theme", theme);
+    root.className += " js";
+  })();
+</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="/">Chenda Duan</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav class="nav__links" id="nav-links" aria-label="Menu">
+      <a href="/publications/">Publications</a>
+      <a href="/resume/">Resume</a>
+      <a href="/teaching/">Teaching</a>
+      <a href="/hobby/">Hobby</a>
+      <a class="nav__lang" href="/zh/" hreflang="zh" lang="zh" aria-label="切换到中文">中文</a>
+      <button class="nav__theme" type="button" data-theme-toggle aria-label="Switch between light and dark" title="Switch between light and dark">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="who">
+        <img src="/assets/img/chenda_newpic_336.jpg" width="132" height="132" alt="">
+        <span><strong>Chenda Duan</strong>PhD candidate, Electrical and Computer Engineering, UCLA</span>
+      </p>
+      <h1 class="statement">
+        <button type="button" data-topic="agent" data-form="agent" data-title="Agentic post-training" data-caption="An agentic LLM for real-world work, from everyday requests to long-horizon, expert-level tasks. It calls a tool, reads what comes back, and decides the next step." aria-pressed="false"><i class="dot" aria-hidden="true"></i><span>I train agentic LLMs,</span></button>
+        <button type="button" data-topic="memory" data-form="memory" data-title="Memory and reasoning for LLMs and VLMs" data-caption="A memory graph. Entities and events are linked, so a question is answered by following the links." aria-pressed="false"><i class="dot" aria-hidden="true"></i><span>build brain and memory for them,</span></button>
+        <button type="button" data-topic="neuro" data-form="neuro" data-title="AI for neuroscience" data-caption="Neural recordings. I am interested in both pathological and cognitive tasks, in how the brain works and how thinking and memory work." aria-pressed="false"><i class="dot" aria-hidden="true"></i><span>and study how the human brain works.</span></button>
+      </h1>
+      <div class="status">
+        <div>
+          <p class="status__lead"><i class="status__dot" aria-hidden="true"></i>Open to 2027 internships</p>
+          <p class="status__text">Research scientist intern in the US, winter, spring or summer, on agentic LLM/VLM post-training.</p>
+        </div>
+        <a class="status__cta" href="mailto:chenda@ucla.edu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>
+Email me</a>
+      </div>
+      <ul class="links">
+        <li><a href="mailto:chenda@ucla.edu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>
+<span>Email</span></a></li>
+        <li><a href="/resume/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7.5L18 6.5V21H7z"/><path d="M14.5 3v3.5H18M10 11.5h5M10 15h5M10 18.5h3"/></svg>
+<span>Resume</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=DooYOyoAAAAJ"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6V16c1.6 1.4 3.4 2 5.5 2s3.9-.6 5.5-2v-4.4M21.5 9.5V15"/></svg>
+<span>Google Scholar</span></a></li>
+        <li><a href="https://github.com/dadaism6"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="5.5" r="2.2"/><circle cx="6.5" cy="18.5" r="2.2"/><circle cx="17.5" cy="8" r="2.2"/><path d="M6.5 7.7v8.6M17.5 10.2c0 3.2-2.6 4.4-6 4.6-1.9.1-3.6.5-5 1.5"/></svg>
+<span>GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/chenda-d"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3 13h18"/></svg>
+<span>LinkedIn</span></a></li>
+      </ul>
+    </div>
+    <div class="field">
+      <canvas id="field" role="img" aria-label="Animated diagram that changes shape with the selected research direction" data-hub="LLM" data-tools="browser|code|search|files|shell|docs"></canvas>
+      <div class="field__tabs" role="group" aria-label="Choose what the animation shows">
+        <button class="chip" type="button" data-form="agent" data-topic="agent" aria-pressed="false"><i class="dot" aria-hidden="true"></i>Agents</button>
+        <button class="chip" type="button" data-form="memory" data-topic="memory" aria-pressed="false"><i class="dot" aria-hidden="true"></i>Memory</button>
+        <button class="chip" type="button" data-form="neuro" data-topic="neuro" aria-pressed="false"><i class="dot" aria-hidden="true"></i>Brain</button>
+      </div>
+      <p class="field__cap" id="field-cap" aria-hidden="true"><i class="dot"></i><span><strong></strong> <span></span></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="research">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2>What I work on</h2>
+    </div>
+    <div class="dirs">
+      <article class="dir" id="dir-agent" data-topic="agent">
+        <h3><i class="dot" aria-hidden="true"></i><span>Agentic post-training</span></h3>
+        <p class="dir__blurb">From base model to working agent. I own the full post-training stack, from training infrastructure and data generation to reinforcement learning and evaluation.</p>
+        <p class="dir__label">Selected work</p>
+        <ul class="works">
+          <li>
+            <p class="work__title"><a href="https://accio-lab.github.io/occamy/">Occamy-1.0: Open Pareto-frontier 35B Intelligence for Co-work</a></p>
+            <p class="work__meta">arXiv 2026</p>
+            <p class="work__links"><a class="site-link" href="https://accio-lab.github.io/occamy/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+Project site</a><a href="https://arxiv.org/abs/2609.11977">arXiv</a><a href="https://github.com/Accio-Lab/Dressage">Code</a><a href="https://huggingface.co/Accio-Lab/occamy-1.0">Model</a>
+</p>
+            <ul class="work__points">
+              <li>Co-led the <strong>post-training</strong> of this 35B model for long-horizon agentic tasks, including SFT and SAO reinforcement learning. It gains 12.7 points on Claw-Eval and 20.1 points on AutomationBench over its base model.</li>
+              <li>Designed and built the <strong>agent-training infrastructure</strong>, with high-concurrency sandbox orchestration and asynchronous rollout and training.</li>
+              <li>Developed a unified <strong>co-work task protocol</strong> with multi-harness support and automated provisioning of task workspaces.</li>
+              <li>Designed the <strong>data-generation pipelines</strong> for complex, realistic knowledge-work and office tasks, and brought the major agent benchmarks into the evaluation stack.</li>
+            </ul>
+          </li>
+        </ul>
+      </article>
+      <article class="dir" id="dir-memory" data-topic="memory">
+        <h3><i class="dot" aria-hidden="true"></i><span>Memory and reasoning for LLMs and VLMs</span></h3>
+        <p class="dir__blurb">Structured memory and next-generation RAG, so that models can organize, retrieve and reason over long-horizon context in text and video.</p>
+        <p class="dir__label">Selected work</p>
+        <ul class="works">
+          <li>
+            <p class="work__title"><a href="https://arxiv.org/pdf/2602.15156">Panini: Continual Learning in Token Space via Structured Memory</a></p>
+            <p class="work__meta">ICML 2026</p>
+            <p class="work__links"><a href="https://arxiv.org/pdf/2602.15156">Paper</a><a href="https://github.com/roychowdhuryresearch/gsw-memory">Code</a>
+</p>
+          </li>
+          <li>
+            <p class="work__title"><a href="https://arxiv.org/abs/2511.07587">Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces</a></p>
+            <p class="work__meta">AAAI 2026<span class="tag">Oral</span></p>
+            <p class="work__links"><a href="https://arxiv.org/abs/2511.07587">arXiv</a><a href="https://github.com/roychowdhuryresearch/gsw-memory">Code</a>
+</p>
+          </li>
+        </ul>
+      </article>
+      <article class="dir" id="dir-neuro" data-topic="neuro">
+        <h3><i class="dot" aria-hidden="true"></i><span>AI for neuroscience</span></h3>
+        <p class="dir__blurb">From cognition to pathology. I decode human memory and cognition from neural activity, and build datasets and foundation models for intracranial EEG in epilepsy research.</p>
+        <p class="dir__label">Selected work</p>
+        <ul class="works">
+          <li>
+            <p class="work__title"><a href="https://omni-ieeg.github.io/omni-ieeg/">Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research</a></p>
+            <p class="work__meta">ICLR 2026</p>
+            <p class="work__links"><a class="site-link" href="https://omni-ieeg.github.io/omni-ieeg/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+Project site</a><a href="https://openreview.net/forum?id=rv9lQpY5cG">Paper</a><a href="https://arxiv.org/abs/2602.16072">arXiv</a><a href="https://github.com/Omni-iEEG/Omni-iEEG">Code</a>
+</p>
+          </li>
+          <li>
+            <p class="work__title"><a href="https://omni-ieeg.github.io/phase/">PHASE: A Physiology-Guided Hierarchical Foundation Model for Intracranial EEG</a></p>
+            <p class="work__meta">arXiv 2026</p>
+            <p class="work__links"><a class="site-link" href="https://omni-ieeg.github.io/phase/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+Project site</a><a href="https://arxiv.org/abs/2609.36087">arXiv</a>
+</p>
+          </li>
+          <li>
+            <p class="work__title"><a href="https://www.biorxiv.org/content/10.1101/2025.07.01.662486v4.full">Reading specific memories from human neurons before and after sleep</a></p>
+            <p class="work__meta">bioRxiv 2025</p>
+            <p class="work__links"><a href="https://www.biorxiv.org/content/10.1101/2025.07.01.662486v4.full">Paper</a><a href="https://github.com/roychowdhuryresearch/human-memory-decoder">Code</a>
+</p>
+          </li>
+        </ul>
+      </article>
+    </div>
+    <p class="more"><a href="/publications/">All publications</a></p>
+  </div>
+</section>
+
+<section class="sec" id="news">
+  <div class="wrap split">
+    <div class="sec__head"><h2>News</h2></div>
+    <div>
+      <ol class="rows">
+        <li>
+          <time datetime="2026-05-01">May 2026</time>
+          <div class="what">One paper got in <code class="language-plaintext highlighter-rouge">ICML 2026</code>! 😄 Thanks to all the co-authors~
+</div>
+        </li>
+        <li>
+          <time datetime="2026-02-11">Feb 2026</time>
+          <div class="what">I will join <code class="language-plaintext highlighter-rouge">Accio @ Alibaba</code> in Sunnyvale as Research Intern starting March!
+</div>
+        </li>
+        <li>
+          <time datetime="2026-01-26">Jan 2026</time>
+          <div class="what"><code class="language-plaintext highlighter-rouge">Omni-iEEG</code> got accepted to <code class="language-plaintext highlighter-rouge">ICLR 2026</code>😄
+</div>
+        </li>
+        <li>
+          <time datetime="2025-11-07">Nov 2025</time>
+          <div class="what">One paper got accepted to <code class="language-plaintext highlighter-rouge">AAAI 2026</code> as <code class="language-plaintext highlighter-rouge">Oral Presentation</code>!🎉
+</div>
+        </li>
+        <li>
+          <time datetime="2025-02-26">Feb 2025</time>
+          <div class="what">One paper got accepted to <code class="language-plaintext highlighter-rouge">ICLR 2025</code> as Spotlight, and one paper got accepted to <code class="language-plaintext highlighter-rouge">CVPR 2025</code>!🎉 Thanks to my co-authors!😄
+</div>
+        </li>
+      </ol>
+      <details class="older">
+        <summary>Earlier news</summary>
+        <ol class="rows">
+          <li>
+            <time datetime="2024-03-22">Mar 2024</time>
+            <div class="what">Finally got my Ph.D offer from <code class="language-plaintext highlighter-rouge">UCLA ECE</code>! Another 5 years@UCLA🤔
+</div>
+          </li>
+          <li>
+            <time datetime="2023-09-22">Sep 2023</time>
+            <div class="what">Two papers accepted by <code class="language-plaintext highlighter-rouge">NeurIPS 2023</code>!🎉 One as <code class="language-plaintext highlighter-rouge">Spotlight</code> and one as <code class="language-plaintext highlighter-rouge">Poster</code>!🙂
+</div>
+          </li>
+          <li>
+            <time datetime="2023-09-13">Sep 2023</time>
+            <div class="what">I will be the <code class="language-plaintext highlighter-rouge">Associate Instructor</code> for <code class="language-plaintext highlighter-rouge">CSM152A</code> for the fall quarter！
+</div>
+          </li>
+          <li>
+            <time datetime="2023-04-10">Apr 2023</time>
+            <div class="what">I will join <code class="language-plaintext highlighter-rouge">Kuaishou Technology®</code> as a <code class="language-plaintext highlighter-rouge">ML &amp; Algorithm Engineer</code> Intern this Summer!🙂
+</div>
+          </li>
+          <li>
+            <time datetime="2023-03-12">Mar 2023</time>
+            <div class="what">I will be the <code class="language-plaintext highlighter-rouge">TA</code> for <code class="language-plaintext highlighter-rouge">CS33</code> next quarter!
+</div>
+          </li>
+          <li>
+            <time datetime="2022-11-08">Nov 2022</time>
+            <div class="what">I will continue to be the <code class="language-plaintext highlighter-rouge">TA</code> for <code class="language-plaintext highlighter-rouge">CS174A</code> for Winter 2023 (and potentially Spring2023)!
+</div>
+          </li>
+          <li>
+            <time datetime="2022-09-09">Sep 2022</time>
+            <div class="what">I will be the <code class="language-plaintext highlighter-rouge">TA</code> for <code class="language-plaintext highlighter-rouge">UCLA-CS174A</code> this FALL🧐
+</div>
+          </li>
+          <li>
+            <time datetime="2022-04-01">Apr 2022</time>
+            <div class="what">I finally decide to stay at UCLA for two more years for the MSCS program😊
+</div>
+          </li>
+          <li>
+            <time datetime="2022-03-19">Mar 2022</time>
+            <div class="what">Master degree application seasons ends, just like 3 years ago, nothing exciting, only pities😷
+</div>
+          </li>
+        </ol>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="path">
+  <div class="wrap split">
+    <div class="sec__head"><h2>Path so far</h2></div>
+    <ol class="rows">
+      <li>
+        <span class="when">2026</span>
+        <div class="what">
+          <strong><a href="https://www.accio.com/work">Research intern, Alibaba Accio</a></strong>
+          <p>Agentic post-training. Co-led the development of Occamy-1.0 and built its agentic training infrastructure.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2024–</span>
+        <div class="what">
+          <strong><a href="https://www.vwaniroychowdhury.com/">PhD, Electrical and Computer Engineering, UCLA</a></strong>
+          <p>Advised by Prof. Vwani Roychowdhury. Memory for LLMs and VLMs, and AI for neuroscience.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2023</span>
+        <div class="what">
+          <strong><a href="https://kling.ai/">Research intern, Kuaishou, Kling team</a></strong>
+          <p>Vision-language models for video understanding.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2022–2024</span>
+        <div class="what">
+          <strong><a href="https://boleizhou.github.io/">MS, Computer Science, UCLA</a></strong>
+          <p>Research with Prof. Bolei Zhou on embodied AI, reinforcement learning and autonomous driving.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2019–2022</span>
+        <div class="what">
+          <strong>BS, Computer Science, UCLA</strong>
+          <p>Summa cum laude. Research with Prof. M. Khalid Jawed on robotics and with Dr. Roel Ophoff on statistical genetics.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="earlier">
+  <div class="wrap split">
+    <div class="sec__head"><h2>Earlier work</h2></div>
+    <div>
+      <p>Before my PhD I worked on embodied AI, reinforcement learning and autonomous driving with Prof. Bolei Zhou, and on robotics and statistical genetics as an undergraduate.</p>
+      <ul class="earlier">
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/metavqa">Embodied Scene Understanding for Vision Language Models via MetaVQA</a></p>
+            <p class="work__meta">CVPR 2025</p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/metavqa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+Project site</a><a href="https://arxiv.org/abs/2501.09167">arXiv</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/metaurban">MetaUrban: An Embodied AI Simulation Platform for Urban Micromobility</a></p>
+            <p class="work__meta">ICLR 2025<span class="tag">Spotlight</span></p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/metaurban"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+Project site</a><a href="https://arxiv.org/abs/2407.08725">arXiv</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/pvp">Learning from Active Human Involvement through Proxy Value Propagation</a></p>
+            <p class="work__meta">NeurIPS 2023<span class="tag">Spotlight</span></p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/pvp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+Project site</a><a href="https://openreview.net/pdf?id=q8SukwaEBy">Paper</a><a href="https://github.com/metadriverse/PVP">Code</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/scenarionet">ScenarioNet: Open-Source Platform for Large-Scale Traffic Scenario Simulation and Modeling</a></p>
+            <p class="work__meta">NeurIPS 2023</p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/scenarionet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+Project site</a><a href="https://arxiv.org/abs/2306.12241">arXiv</a><a href="https://github.com/metadriverse/scenarionet">Code</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="genomics">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://www.biorxiv.org/content/10.1101/2023.05.24.542156v1.abstract">Cell type deconvolution of bulk blood RNA-Seq to reveal biological insights of neuropsychiatric disorders</a></p>
+            <p class="work__meta">European Neuropsychopharmacology 2022</p>
+            <p class="work__links"><a href="https://www.biorxiv.org/content/10.1101/2023.05.24.542156v1.abstract">Paper</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="genomics">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://www.sciencedirect.com/science/article/pii/S2666247722000197">Powerful eQTL mapping through low-coverage RNA sequencing</a></p>
+            <p class="work__meta">HGG Advances 2022</p>
+            <p class="work__links"><a href="https://www.sciencedirect.com/science/article/pii/S2666247722000197">Paper</a>
+</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap split">
+    <div class="sec__head"><h2>About me</h2></div>
+    <div class="about">
+      <img src="/assets/img/chenda_newpic_336.jpg" width="168" height="168" alt="Chenda Duan" loading="lazy">
+      <div>
+        <p>I am a third-year PhD candidate at UCLA, advised by Prof. <a href="https://www.vwaniroychowdhury.com/">Vwani Roychowdhury</a>. In 2026 I interned at <a href="https://www.accio.com/work">Alibaba Accio</a>, where I worked on agentic post-training and co-led the development of <a href="https://huggingface.co/Accio-Lab/occamy-1.0">Occamy-1.0</a>, a 35B co-work model.</p>
+        <p>I earned my BS and MS in Computer Science at UCLA as well. My master's research was with Prof. <a href="https://boleizhou.github.io/">Bolei Zhou</a>, and as an undergraduate I worked with Prof. <a href="https://structures.computer/">M. Khalid Jawed</a> and Dr. <a href="https://bri.ucla.edu/people/roel-ophoff/">Roel Ophoff</a>. That makes me a ten-year Bruin.</p>
+        <p>I believe in interdisciplinary research and a broad skill set. The thread through my work is memory, in models and in people. I use AI to study how the brain stores and recalls experience, and I take what the brain does as inspiration for more adaptive models.</p>
+        
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__name">Chenda Duan</p>
+        <p>PhD candidate, Electrical and Computer Engineering, UCLA</p>
+        <p>Los Angeles, CA &nbsp; <a href="mailto:chenda@ucla.edu">chenda@ucla.edu</a></p>
+      </div>
+      <ul class="foot__links">
+        <li><a href="mailto:chenda@ucla.edu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>
+<span>Email</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=DooYOyoAAAAJ"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6V16c1.6 1.4 3.4 2 5.5 2s3.9-.6 5.5-2v-4.4M21.5 9.5V15"/></svg>
+<span>Google Scholar</span></a></li>
+        <li><a href="https://github.com/dadaism6"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="5.5" r="2.2"/><circle cx="6.5" cy="18.5" r="2.2"/><circle cx="17.5" cy="8" r="2.2"/><path d="M6.5 7.7v8.6M17.5 10.2c0 3.2-2.6 4.4-6 4.6-1.9.1-3.6.5-5 1.5"/></svg>
+<span>GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/chenda-d"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3 13h18"/></svg>
+<span>LinkedIn</span></a></li>
+      </ul>
+    </div>
+    <p class="foot__small">&copy; 2026 Chenda Duan. Built with Jekyll, hosted on GitHub Pages. Last updated: 2026-12-06.</p>
+  </div>
+</footer>
+<div aria-hidden="true" class="vh">
+  <script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=nCE9AwDIOaj24LvfzA423kLKRRyG5g0hflb-BYRiz4M&amp;cl=ffffff&amp;w=a"></script>
+</div>
+
+<script src="/assets/site/field.js?v=20261206"></script>
+<script src="/assets/site/site.js?v=20261206"></script>
+</body>
+</html>

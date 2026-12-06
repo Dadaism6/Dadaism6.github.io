@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>段辰达</title>
+<meta name="description" content="段辰达，UCLA 博士候选人。训练智能体大模型，为它们构建大脑与记忆，也研究人脑如何工作。">
+<meta name="author" content="Chenda Duan">
+<link rel="canonical" href="https://chendaduan.com/zh/">
+<link rel="alternate" hreflang="zh" href="https://chendaduan.com/zh/">
+<link rel="alternate" hreflang="en" href="https://chendaduan.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chenda Duan">
+<meta property="og:title" content="段辰达">
+<meta property="og:description" content="段辰达，UCLA 博士候选人。训练智能体大模型，为它们构建大脑与记忆，也研究人脑如何工作。">
+<meta property="og:url" content="https://chendaduan.com/zh/">
+<meta property="og:image" content="https://chendaduan.com/assets/img/chenda_newpic.png">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/img/littlechicken.jpg">
+<link rel="preload" href="/assets/site/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/site.css?v=20261206">
+<link rel="alternate" type="application/rss+xml" title="Chenda Duan" href="/feed.xml">
+<script>
+  // Pick the theme before the page paints: the visitor's saved choice, else the system setting.
+  (function () {
+    var root = document.documentElement;
+    var theme = null;
+    try { theme = localStorage.getItem("theme"); } catch (e) {}
+    if (theme !== "light" && theme !== "dark") {
+      theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    root.setAttribute("data-theme", theme);
+    root.className += " js";
+  })();
+</script>
+
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="/zh/">段辰达</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links">菜单</button>
+    <nav class="nav__links" id="nav-links" aria-label="菜单">
+      <a href="/zh/publications/">论文</a>
+      <a href="/zh/resume/">简历</a>
+      <a href="/zh/teaching/">教学</a>
+      <a href="/zh/hobby/">爱好</a>
+      <a class="nav__lang" href="/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="nav__theme" type="button" data-theme-toggle aria-label="切换明暗主题" title="切换明暗主题">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="who">
+        <img src="/assets/img/chenda_newpic_336.jpg" width="132" height="132" alt="">
+        <span><strong>段辰达</strong>UCLA 电子与计算机工程系博士候选人</span>
+      </p>
+      <h1 class="statement">
+        <button type="button" data-topic="agent" data-form="agent" data-title="大模型的智能体后训练" data-caption="面向真实工作的智能体大模型，从日常需求到长程、专业级的任务。它调用工具、读取返回结果，再决定下一步。" aria-pressed="false"><i class="dot" aria-hidden="true"></i><span>我训练智能体大模型，</span></button>
+        <button type="button" data-topic="memory" data-form="memory" data-title="大模型的记忆与推理" data-caption="记忆图谱：实体和事件相互连接，回答问题时沿着连接去检索。" aria-pressed="false"><i class="dot" aria-hidden="true"></i><span>为它们构建大脑与记忆，</span></button>
+        <button type="button" data-topic="neuro" data-form="neuro" data-title="AI for Neuroscience" data-caption="神经记录：我对病理和认知两类任务都感兴趣，想弄清大脑如何工作，思考和记忆又是如何运作的。" aria-pressed="false"><i class="dot" aria-hidden="true"></i><span>也研究人脑如何工作。</span></button>
+      </h1>
+      <div class="status">
+        <div>
+          <p class="status__lead"><i class="status__dot" aria-hidden="true"></i>正在找 2027 年的实习</p>
+          <p class="status__text">在美国的 Research Scientist 实习，冬季、春季或夏季均可，方向是 LLM/VLM 的智能体后训练。</p>
+        </div>
+        <a class="status__cta" href="mailto:chenda@ucla.edu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>
+给我发邮件</a>
+      </div>
+      <ul class="links">
+        <li><a href="mailto:chenda@ucla.edu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>
+<span>邮箱</span></a></li>
+        <li><a href="/zh/resume/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7.5L18 6.5V21H7z"/><path d="M14.5 3v3.5H18M10 11.5h5M10 15h5M10 18.5h3"/></svg>
+<span>简历</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=DooYOyoAAAAJ"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6V16c1.6 1.4 3.4 2 5.5 2s3.9-.6 5.5-2v-4.4M21.5 9.5V15"/></svg>
+<span>Google Scholar</span></a></li>
+        <li><a href="https://github.com/dadaism6"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="5.5" r="2.2"/><circle cx="6.5" cy="18.5" r="2.2"/><circle cx="17.5" cy="8" r="2.2"/><path d="M6.5 7.7v8.6M17.5 10.2c0 3.2-2.6 4.4-6 4.6-1.9.1-3.6.5-5 1.5"/></svg>
+<span>GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/chenda-d"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3 13h18"/></svg>
+<span>LinkedIn</span></a></li>
+      </ul>
+    </div>
+    <div class="field">
+      <canvas id="field" role="img" aria-label="随所选研究方向变换形态的动画示意图" data-hub="LLM" data-tools="浏览器|代码|搜索|文件|终端|文档"></canvas>
+      <div class="field__tabs" role="group" aria-label="选择动画展示的方向">
+        <button class="chip" type="button" data-form="agent" data-topic="agent" aria-pressed="false"><i class="dot" aria-hidden="true"></i>智能体</button>
+        <button class="chip" type="button" data-form="memory" data-topic="memory" aria-pressed="false"><i class="dot" aria-hidden="true"></i>记忆</button>
+        <button class="chip" type="button" data-form="neuro" data-topic="neuro" aria-pressed="false"><i class="dot" aria-hidden="true"></i>人脑</button>
+      </div>
+      <p class="field__cap" id="field-cap" aria-hidden="true"><i class="dot"></i><span><strong></strong> <span></span></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="research">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2>我在做什么</h2>
+    </div>
+    <div class="dirs">
+      <article class="dir" id="dir-agent" data-topic="agent">
+        <h3><i class="dot" aria-hidden="true"></i><span>大模型的智能体后训练</span></h3>
+        <p class="dir__blurb">从基座模型到能干活的智能体。后训练的整条链路我都做，从训练基础设施、数据生成到强化学习和评测。</p>
+        <p class="dir__label">代表工作</p>
+        <ul class="works">
+          <li>
+            <p class="work__title"><a href="https://accio-lab.github.io/occamy/">Occamy-1.0: Open Pareto-frontier 35B Intelligence for Co-work</a></p>
+            <p class="work__meta">arXiv 2026</p>
+            <p class="work__links"><a class="site-link" href="https://accio-lab.github.io/occamy/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+项目网站</a><a href="https://arxiv.org/abs/2609.11977">arXiv</a><a href="https://github.com/Accio-Lab/Dressage">代码</a><a href="https://huggingface.co/Accio-Lab/occamy-1.0">模型</a>
+</p>
+            <ul class="work__points">
+              <li>共同主导这个 35B 模型的<strong>后训练</strong>，包括 SFT 和 SAO 强化学习。模型面向长程智能体任务，相比基座模型在 Claw-Eval 上提升 12.7 分，在 AutomationBench 上提升 20.1 分。</li>
+              <li>设计并搭建<strong>智能体训练基础设施</strong>，支持高并发的沙盒编排和异步的 rollout 与训练。</li>
+              <li>开发统一的 <strong>co-work 任务协议</strong>，支持多种 harness，并能自动配置任务所需的工作区。</li>
+              <li>设计<strong>数据生成流程</strong>，覆盖复杂、真实的知识工作和办公类任务，并把主流智能体评测接入评测体系。</li>
+            </ul>
+          </li>
+        </ul>
+      </article>
+      <article class="dir" id="dir-memory" data-topic="memory">
+        <h3><i class="dot" aria-hidden="true"></i><span>大模型的记忆与推理</span></h3>
+        <p class="dir__blurb">结构化记忆与下一代 RAG，让模型能在文本和视频中组织、检索并推理长跨度的上下文。</p>
+        <p class="dir__label">代表工作</p>
+        <ul class="works">
+          <li>
+            <p class="work__title"><a href="https://arxiv.org/pdf/2602.15156">Panini: Continual Learning in Token Space via Structured Memory</a></p>
+            <p class="work__meta">ICML 2026</p>
+            <p class="work__links"><a href="https://arxiv.org/pdf/2602.15156">论文</a><a href="https://github.com/roychowdhuryresearch/gsw-memory">代码</a>
+</p>
+          </li>
+          <li>
+            <p class="work__title"><a href="https://arxiv.org/abs/2511.07587">Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces</a></p>
+            <p class="work__meta">AAAI 2026<span class="tag">Oral</span></p>
+            <p class="work__links"><a href="https://arxiv.org/abs/2511.07587">arXiv</a><a href="https://github.com/roychowdhuryresearch/gsw-memory">代码</a>
+</p>
+          </li>
+        </ul>
+      </article>
+      <article class="dir" id="dir-neuro" data-topic="neuro">
+        <h3><i class="dot" aria-hidden="true"></i><span>AI for Neuroscience</span></h3>
+        <p class="dir__blurb">从认知到病理。我从神经活动中解码人类的记忆与认知，也为癫痫研究构建颅内脑电（iEEG）的数据集和基础模型。</p>
+        <p class="dir__label">代表工作</p>
+        <ul class="works">
+          <li>
+            <p class="work__title"><a href="https://omni-ieeg.github.io/omni-ieeg/">Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research</a></p>
+            <p class="work__meta">ICLR 2026</p>
+            <p class="work__links"><a class="site-link" href="https://omni-ieeg.github.io/omni-ieeg/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+项目网站</a><a href="https://openreview.net/forum?id=rv9lQpY5cG">论文</a><a href="https://arxiv.org/abs/2602.16072">arXiv</a><a href="https://github.com/Omni-iEEG/Omni-iEEG">代码</a>
+</p>
+          </li>
+          <li>
+            <p class="work__title"><a href="https://omni-ieeg.github.io/phase/">PHASE: A Physiology-Guided Hierarchical Foundation Model for Intracranial EEG</a></p>
+            <p class="work__meta">arXiv 2026</p>
+            <p class="work__links"><a class="site-link" href="https://omni-ieeg.github.io/phase/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+项目网站</a><a href="https://arxiv.org/abs/2609.36087">arXiv</a>
+</p>
+          </li>
+          <li>
+            <p class="work__title"><a href="https://www.biorxiv.org/content/10.1101/2025.07.01.662486v4.full">Reading specific memories from human neurons before and after sleep</a></p>
+            <p class="work__meta">bioRxiv 2025</p>
+            <p class="work__links"><a href="https://www.biorxiv.org/content/10.1101/2025.07.01.662486v4.full">论文</a><a href="https://github.com/roychowdhuryresearch/human-memory-decoder">代码</a>
+</p>
+          </li>
+        </ul>
+      </article>
+    </div>
+    <p class="more"><a href="/zh/publications/">全部论文</a></p>
+  </div>
+</section>
+
+<section class="sec" id="news">
+  <div class="wrap split">
+    <div class="sec__head"><h2>动态</h2></div>
+    <div>
+      <ol class="rows">
+        <li>
+          <time datetime="2026-05-01">2026 年 5 月</time>
+          <div class="what">一篇论文中了 <code class="language-plaintext highlighter-rouge">ICML 2026</code>！😄 感谢所有 co-authors~
+</div>
+        </li>
+        <li>
+          <time datetime="2026-02-11">2026 年 2 月</time>
+          <div class="what">我将从三月开始在 Sunnyvale 加入 <code class="language-plaintext highlighter-rouge">Accio @ Alibaba</code>，担任 Research Intern！
+</div>
+        </li>
+        <li>
+          <time datetime="2026-01-26">2026 年 1 月</time>
+          <div class="what"><code class="language-plaintext highlighter-rouge">Omni-iEEG</code> 被 <code class="language-plaintext highlighter-rouge">ICLR 2026</code> 接收了😄
+</div>
+        </li>
+        <li>
+          <time datetime="2025-11-07">2025 年 11 月</time>
+          <div class="what">一篇论文被 <code class="language-plaintext highlighter-rouge">AAAI 2026</code> 接收为 <code class="language-plaintext highlighter-rouge">Oral Presentation</code>！🎉
+</div>
+        </li>
+        <li>
+          <time datetime="2025-02-26">2025 年 2 月</time>
+          <div class="what">一篇论文以 Spotlight 形式被 <code class="language-plaintext highlighter-rouge">ICLR 2025</code> 接收，另一篇论文被 <code class="language-plaintext highlighter-rouge">CVPR 2025</code> 接收！🎉 感谢所有 co-authors！😄
+</div>
+        </li>
+      </ol>
+      <details class="older">
+        <summary>更早的动态</summary>
+        <ol class="rows">
+          <li>
+            <time datetime="2024-03-22">2024 年 3 月</time>
+            <div class="what">终于拿到了 <code class="language-plaintext highlighter-rouge">UCLA ECE</code> 的 Ph.D offer！又是 UCLA 的 5 年🤔
+</div>
+          </li>
+          <li>
+            <time datetime="2023-09-22">2023 年 9 月</time>
+            <div class="what">两篇论文被 <code class="language-plaintext highlighter-rouge">NeurIPS 2023</code> 接收！🎉 其中一篇是 <code class="language-plaintext highlighter-rouge">Spotlight</code>，另一篇是 <code class="language-plaintext highlighter-rouge">Poster</code>！🙂
+</div>
+          </li>
+          <li>
+            <time datetime="2023-09-13">2023 年 9 月</time>
+            <div class="what">这个秋季我会担任 <code class="language-plaintext highlighter-rouge">CSM152A</code> 的 <code class="language-plaintext highlighter-rouge">Associate Instructor</code>！
+</div>
+          </li>
+          <li>
+            <time datetime="2023-04-10">2023 年 4 月</time>
+            <div class="what">今年夏天我会加入 <code class="language-plaintext highlighter-rouge">快手科技®</code>，担任 <code class="language-plaintext highlighter-rouge">机器学习与算法工程师</code> 实习生！🙂
+</div>
+          </li>
+          <li>
+            <time datetime="2023-03-12">2023 年 3 月</time>
+            <div class="what">下个 quarter 我会担任 <code class="language-plaintext highlighter-rouge">CS33</code> 的 <code class="language-plaintext highlighter-rouge">TA</code>！
+</div>
+          </li>
+          <li>
+            <time datetime="2022-11-08">2022 年 11 月</time>
+            <div class="what">2023 冬季我会继续担任 <code class="language-plaintext highlighter-rouge">CS174A</code> 的 <code class="language-plaintext highlighter-rouge">TA</code>，也可能继续到春季！
+</div>
+          </li>
+          <li>
+            <time datetime="2022-09-09">2022 年 9 月</time>
+            <div class="what">这个秋季我会担任 <code class="language-plaintext highlighter-rouge">UCLA-CS174A</code> 的 <code class="language-plaintext highlighter-rouge">TA</code>🧐
+</div>
+          </li>
+          <li>
+            <time datetime="2022-04-01">2022 年 4 月</time>
+            <div class="what">我最终决定继续留在 UCLA 读两年 MSCS😊
+</div>
+          </li>
+          <li>
+            <time datetime="2022-03-19">2022 年 3 月</time>
+            <div class="what">硕士申请季结束了，和三年前一样，没什么兴奋，只有遗憾😷
+</div>
+          </li>
+        </ol>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="path">
+  <div class="wrap split">
+    <div class="sec__head"><h2>经历</h2></div>
+    <ol class="rows">
+      <li>
+        <span class="when">2026</span>
+        <div class="what">
+          <strong><a href="https://www.accio.com/work">阿里巴巴 Accio，Research Intern</a></strong>
+          <p>智能体后训练。共同主导 Occamy-1.0 的研发，搭建智能体训练基础设施。</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2024–</span>
+        <div class="what">
+          <strong><a href="https://www.vwaniroychowdhury.com/">UCLA 电子与计算机工程，博士</a></strong>
+          <p>导师 Vwani Roychowdhury 教授。大模型记忆，以及 AI for Neuroscience。</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2023</span>
+        <div class="what">
+          <strong><a href="https://kling.ai/">快手可灵团队，Research Intern</a></strong>
+          <p>面向视频理解的视觉语言模型。</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2022–2024</span>
+        <div class="what">
+          <strong><a href="https://boleizhou.github.io/">UCLA 计算机科学，硕士</a></strong>
+          <p>在 Bolei Zhou 老师组里做具身智能、强化学习和自动驾驶。</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2019–2022</span>
+        <div class="what">
+          <strong>UCLA 计算机科学，本科</strong>
+          <p>Summa Cum Laude。跟 M. Khalid Jawed 老师做机器人，跟 Roel Ophoff 博士做统计遗传学。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="earlier">
+  <div class="wrap split">
+    <div class="sec__head"><h2>更早的工作</h2></div>
+    <div>
+      <p>读博之前，我在 Bolei Zhou 老师组里做具身智能、强化学习和自动驾驶；本科期间做过机器人和统计遗传学。</p>
+      <ul class="earlier">
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/metavqa">Embodied Scene Understanding for Vision Language Models via MetaVQA</a></p>
+            <p class="work__meta">CVPR 2025</p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/metavqa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+项目网站</a><a href="https://arxiv.org/abs/2501.09167">arXiv</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/metaurban">MetaUrban: An Embodied AI Simulation Platform for Urban Micromobility</a></p>
+            <p class="work__meta">ICLR 2025<span class="tag">Spotlight</span></p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/metaurban"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+项目网站</a><a href="https://arxiv.org/abs/2407.08725">arXiv</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/pvp">Learning from Active Human Involvement through Proxy Value Propagation</a></p>
+            <p class="work__meta">NeurIPS 2023<span class="tag">Spotlight</span></p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/pvp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+项目网站</a><a href="https://openreview.net/pdf?id=q8SukwaEBy">论文</a><a href="https://github.com/metadriverse/PVP">代码</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="embodied">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://metadriverse.github.io/scenarionet">ScenarioNet: Open-Source Platform for Large-Scale Traffic Scenario Simulation and Modeling</a></p>
+            <p class="work__meta">NeurIPS 2023</p>
+            <p class="work__links"><a class="site-link" href="https://metadriverse.github.io/scenarionet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6.2 6.8h.01M8.8 6.8h.01"/></svg>
+项目网站</a><a href="https://arxiv.org/abs/2306.12241">arXiv</a><a href="https://github.com/metadriverse/scenarionet">代码</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="genomics">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://www.biorxiv.org/content/10.1101/2023.05.24.542156v1.abstract">Cell type deconvolution of bulk blood RNA-Seq to reveal biological insights of neuropsychiatric disorders</a></p>
+            <p class="work__meta">European Neuropsychopharmacology 2022</p>
+            <p class="work__links"><a href="https://www.biorxiv.org/content/10.1101/2023.05.24.542156v1.abstract">论文</a>
+</p>
+          </div>
+        </li>
+        <li data-topic="genomics">
+          <i class="dot" aria-hidden="true"></i>
+          <div>
+            <p class="work__title"><a href="https://www.sciencedirect.com/science/article/pii/S2666247722000197">Powerful eQTL mapping through low-coverage RNA sequencing</a></p>
+            <p class="work__meta">HGG Advances 2022</p>
+            <p class="work__links"><a href="https://www.sciencedirect.com/science/article/pii/S2666247722000197">论文</a>
+</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap split">
+    <div class="sec__head"><h2>关于我</h2></div>
+    <div class="about">
+      <img src="/assets/img/chenda_newpic_336.jpg" width="168" height="168" alt="段辰达" loading="lazy">
+      <div>
+        <p>我是 UCLA 三年级博士候选人，导师是 <a href="https://www.vwaniroychowdhury.com/">Vwani Roychowdhury</a> 教授。2026 年我在<a href="https://www.accio.com/work">阿里巴巴 Accio</a> 实习，做智能体后训练，并共同主导了 35B co-work 模型 <a href="https://huggingface.co/Accio-Lab/occamy-1.0">Occamy-1.0</a> 的研发。</p>
+        <p>本科和硕士我也都在 UCLA 计算机系读。硕士期间在 <a href="https://boleizhou.github.io/">Bolei Zhou</a> 老师的实验室做研究，本科期间和 <a href="https://structures.computer/">M. Khalid Jawed</a> 老师以及 <a href="https://bri.ucla.edu/people/roel-ophoff/">Roel Ophoff</a> 博士都有合作。算起来，我会在 UCLA 度过十年。</p>
+        <p>我一直相信跨学科研究的价值，也相信要做 life-long learner。贯穿我工作的主线是“记忆”，既包括模型的记忆，也包括人的记忆：用 AI 理解大脑如何存储和回忆经历，也从大脑中获得启发，设计更自适应的模型。</p>
+        
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__name">段辰达</p>
+        <p>UCLA 电子与计算机工程系博士候选人</p>
+        <p>洛杉矶 &nbsp; <a href="mailto:chenda@ucla.edu">chenda@ucla.edu</a></p>
+      </div>
+      <ul class="foot__links">
+        <li><a href="mailto:chenda@ucla.edu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>
+<span>邮箱</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=DooYOyoAAAAJ"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6V16c1.6 1.4 3.4 2 5.5 2s3.9-.6 5.5-2v-4.4M21.5 9.5V15"/></svg>
+<span>Google Scholar</span></a></li>
+        <li><a href="https://github.com/dadaism6"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="5.5" r="2.2"/><circle cx="6.5" cy="18.5" r="2.2"/><circle cx="17.5" cy="8" r="2.2"/><path d="M6.5 7.7v8.6M17.5 10.2c0 3.2-2.6 4.4-6 4.6-1.9.1-3.6.5-5 1.5"/></svg>
+<span>GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/chenda-d"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3 13h18"/></svg>
+<span>LinkedIn</span></a></li>
+      </ul>
+    </div>
+    <p class="foot__small">&copy; 2026 Chenda Duan. 由 Jekyll 生成，托管在 GitHub Pages。 最后更新: 2026-12-06.</p>
+  </div>
+</footer>
+<div aria-hidden="true" class="vh">
+  <script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=nCE9AwDIOaj24LvfzA423kLKRRyG5g0hflb-BYRiz4M&amp;cl=ffffff&amp;w=a"></script>
+</div>
+
+<script src="/assets/site/field.js?v=20261206"></script>
+<script src="/assets/site/site.js?v=20261206"></script>
+</body>
+</html>
