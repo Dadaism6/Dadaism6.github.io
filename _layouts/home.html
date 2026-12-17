@@ -71,7 +71,7 @@ layout: default
           {%- for pub in pubs %}
           {%- assign href = pub.links.website | default: pub.links.arxiv | default: pub.links.paper %}
           <li>
-            <p class="work__title"><a href="{{ href }}">{{ pub.title }}</a></p>
+            <p class="work__title">{% if href %}<a href="{{ href }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</p>
             <p class="work__meta">{{ pub.venue }}{% if pub.note %}<span class="tag">{{ pub.note }}</span>{% endif %}</p>
             <p class="work__links">{% include links.html pub=pub %}</p>
             {%- if pub.points %}
@@ -165,7 +165,7 @@ layout: default
         <li data-topic="{{ pub.topic }}">
           <i class="dot" aria-hidden="true"></i>
           <div>
-            <p class="work__title"><a href="{{ href }}">{{ pub.title }}</a></p>
+            <p class="work__title">{% if href %}<a href="{{ href }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</p>
             <p class="work__meta">{{ pub.venue }}{% if pub.note %}<span class="tag">{{ pub.note }}</span>{% endif %}</p>
             <p class="work__links">{% include links.html pub=pub %}</p>
           </div>

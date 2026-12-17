@@ -96,6 +96,8 @@
   type: list
   contents:
     - One paper submitted to Nature, in revision.
+    - "“PHASE: A Physiology-Guided Hierarchical Foundation Model for Intracranial EEG”. ICLR 2027."
+    - "“Concept-Aligned Neuronal Representation Transfer Across Brain States”. ICLR 2027."
     - "“Occamy-1.0: Open Pareto-frontier 35B Intelligence for Co-work”. arXiv 2026."
     - "“Panini: Continual Learning in Token Space via Structured Memory”. ICML 2026."
     - "“Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research”. ICLR 2026."

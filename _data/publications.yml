@@ -66,15 +66,25 @@
 - id: phase
   title: "PHASE: A Physiology-Guided Hierarchical Foundation Model for Intracranial EEG"
   authors: Yipeng Zhang, Chenda Duan, Yuanyi Ding, Tianyi Wang, Atsuro Daida, Masaki Izumi, Yuta Tanoue, Naoto Kuroda, Shaun A. Hussain, Nishant Sinha, Eishi Asano, Hiroki Nariai, Vwani Roychowdhury
-  venue: arXiv 2026
-  venue_full: arXiv preprint
-  year: 2026
+  venue: ICLR 2027
+  venue_full: International Conference on Learning Representations
+  year: 2027
   topic: neuro
   selected: true
   image: phase.png
   links:
     arxiv: https://arxiv.org/abs/2609.36087
     website: https://omni-ieeg.github.io/phase/
+
+- id: concept-transfer
+  title: "Concept-Aligned Neuronal Representation Transfer Across Brain States"
+  authors: Yuanyi Ding, Chenda Duan, Soraya L. S. Dunn, John J. Sakon, Yipeng Zhang, Joel Isaac Berger, Ariane Rhone, Christopher M. Garcia, Kirill V. Nourski, Hiroto Kawasaki, Itzhak Fried, Vwani Roychowdhury
+  venue: ICLR 2027
+  venue_full: International Conference on Learning Representations
+  year: 2027
+  topic: neuro
+  selected: true
+  label: ICLR 2027
 
 - id: gsw
   title: "Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces"
