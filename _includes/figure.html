@@ -1,5 +1,0 @@
-{%- comment -%} Kept for the older project pages, which call it with path, title and caption. {%- endcomment -%}
-<figure>
-  <img src="{{ include.path | relative_url }}" alt="{{ include.alt | default: include.title | default: '' }}" loading="lazy">
-  {%- if include.caption %}<figcaption class="caption">{{ include.caption }}</figcaption>{% endif %}
-</figure>

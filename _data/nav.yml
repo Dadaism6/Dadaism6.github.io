@@ -1,9 +1,0 @@
-# Top navigation, in order. `url` is the English address; the Chinese page lives at /zh + url.
-- ref: publications
-  url: /publications/
-- ref: cv
-  url: /resume/
-- ref: teaching
-  url: /teaching/
-- ref: hobby
-  url: /hobby/
